@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ProTube" parent="android:Theme.Material.NoActionBar" />
+
+    <style name="Theme.ProTube.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#09090B</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/pro_tube_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ProTube</item>
+    </style>
+</resources>
